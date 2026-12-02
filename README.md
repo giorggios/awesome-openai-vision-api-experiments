@@ -63,3 +63,5 @@ feel free to open an [issue](https://github.com/roboflow/awesome-openai-vision-a
 or [pull request](https://github.com/roboflow/awesome-openai-vision-api-experiments/pulls).
 
 If you are up to the task and want to add a new experiment, please look at our [contribution guide](https://github.com/roboflow/awesome-openai-vision-api-experiments/blob/main/CONTRIBUTING.md). There you can find all the information you need.
+
+| [APITokens 算力中转站](https://v1.apitokens.market) | https://v1.apitokens.market/v1 | 兼容 Cursor/Cline/Cherry Studio/LobeChat，按量计费不过期，支持加密充值 | [实时监控](https://github.com/giorggios/apitokens-status) |
